@@ -1,392 +1,392 @@
 {
   "Flores": {
-    "mes_referencia": "2026-11",
+    "mes_referencia": "2026-12",
     "indicadores": {
       "ortodontia": {
-        "meta": "29.500,00",
-        "ate_o_momento": "26.501,00",
-        "falta": "-2.999,00",
-        "progresso": "89,834%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "clinico_geral": {
-        "meta": "60.000,00",
-        "ate_o_momento": "55.513,65",
-        "falta": "-4.486,35",
-        "progresso": "92,523%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "avaliacoes_google": {
-        "meta": "29",
+        "meta": "0",
         "ate_o_momento": "0",
-        "falta": "29",
+        "falta": "0",
         "progresso": "0,00%",
         "valor_inicial": "186",
         "valor_atual": "186"
       },
       "meta_avaliacao": {
-        "meta": "158",
-        "ate_o_momento": "115",
-        "falta": "-43",
-        "progresso": "72,785%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_profilaxia": {
-        "meta": "53",
-        "ate_o_momento": "49",
-        "falta": "-4",
-        "progresso": "92,453%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_restauracao": {
-        "meta": "53",
-        "ate_o_momento": "59",
-        "falta": "6",
-        "progresso": "111,321%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_convencional": {
-        "meta": "0",
-        "ate_o_momento": "14",
-        "falta": "14",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_estetico": {
-        "meta": "0",
-        "ate_o_momento": "0",
-        "falta": "0",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       }
     },
     "_status": "ok"
   },
   "Caxias": {
-    "mes_referencia": "2026-11",
+    "mes_referencia": "2026-12",
     "indicadores": {
       "ortodontia": {
-        "meta": "46.500,00",
-        "ate_o_momento": "36.451,83",
-        "falta": "-10.048,17",
-        "progresso": "78,391%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "clinico_geral": {
-        "meta": "80.000,00",
-        "ate_o_momento": "42.725,96",
-        "falta": "-37.274,04",
-        "progresso": "53,407%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "avaliacoes_google": {
-        "meta": "40",
+        "meta": "0",
         "ate_o_momento": "0",
-        "falta": "40",
+        "falta": "0",
         "progresso": "0,00%",
         "valor_inicial": "426",
         "valor_atual": "426"
       },
       "meta_avaliacao": {
-        "meta": "224",
-        "ate_o_momento": "148",
-        "falta": "-76",
-        "progresso": "66,071%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_profilaxia": {
-        "meta": "94",
-        "ate_o_momento": "46",
-        "falta": "-48",
-        "progresso": "48,936%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_restauracao": {
-        "meta": "74",
-        "ate_o_momento": "41",
-        "falta": "-33",
-        "progresso": "55,405%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_convencional": {
-        "meta": "0",
-        "ate_o_momento": "9",
-        "falta": "9",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_estetico": {
-        "meta": "0",
-        "ate_o_momento": "0",
-        "falta": "0",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       }
     },
     "_status": "ok"
   },
   "Farroupilha": {
-    "mes_referencia": "2026-11",
+    "mes_referencia": "2026-12",
     "indicadores": {
       "ortodontia": {
-        "meta": "32.500,00",
-        "ate_o_momento": "25.201,80",
-        "falta": "-7.298,20",
-        "progresso": "77,544%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "clinico_geral": {
-        "meta": "32.500,00",
-        "ate_o_momento": "31.203,46",
-        "falta": "-1.296,54",
-        "progresso": "96,011%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "avaliacoes_google": {
-        "meta": "10",
+        "meta": "0",
         "ate_o_momento": "0",
-        "falta": "10",
+        "falta": "0",
         "progresso": "0,00%",
         "valor_inicial": "247",
         "valor_atual": "247"
       },
       "meta_avaliacao": {
-        "meta": "95",
-        "ate_o_momento": "69",
-        "falta": "-26",
-        "progresso": "72,632%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_profilaxia": {
-        "meta": "28",
-        "ate_o_momento": "33",
-        "falta": "5",
-        "progresso": "117,857%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_restauracao": {
-        "meta": "16",
-        "ate_o_momento": "24",
-        "falta": "8",
-        "progresso": "150,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_convencional": {
-        "meta": "0",
-        "ate_o_momento": "11",
-        "falta": "11",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_estetico": {
-        "meta": "0",
-        "ate_o_momento": "1",
-        "falta": "1",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       }
     },
     "_status": "ok"
   },
   "Bento": {
-    "mes_referencia": "2026-11",
+    "mes_referencia": "2026-12",
     "indicadores": {
       "ortodontia": {
-        "meta": "24.000,00",
-        "ate_o_momento": "17.474,99",
-        "falta": "-6.525,01",
-        "progresso": "72,812%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "clinico_geral": {
-        "meta": "24.000,00",
-        "ate_o_momento": "12.917,00",
-        "falta": "-11.083,00",
-        "progresso": "53,821%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "avaliacoes_google": {
-        "meta": "13",
+        "meta": "0",
         "ate_o_momento": "0",
-        "falta": "13",
+        "falta": "0",
         "progresso": "0,00%",
         "valor_inicial": "143",
         "valor_atual": "143"
       },
       "meta_avaliacao": {
-        "meta": "74",
-        "ate_o_momento": "62",
-        "falta": "-12",
-        "progresso": "83,784%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_profilaxia": {
-        "meta": "29",
-        "ate_o_momento": "16",
-        "falta": "-13",
-        "progresso": "55,172%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_restauracao": {
-        "meta": "11",
-        "ate_o_momento": "6",
-        "falta": "-5",
-        "progresso": "54,545%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_convencional": {
-        "meta": "0",
-        "ate_o_momento": "4",
-        "falta": "4",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_estetico": {
-        "meta": "0",
-        "ate_o_momento": "0",
-        "falta": "0",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       }
     },
     "_status": "ok"
   },
   "Encantado": {
-    "mes_referencia": "2026-11",
+    "mes_referencia": "2026-12",
     "indicadores": {
       "ortodontia": {
-        "meta": "37.000,00",
-        "ate_o_momento": "25.410,00",
-        "falta": "-11.590,00",
-        "progresso": "68,676%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "clinico_geral": {
-        "meta": "31.000,00",
-        "ate_o_momento": "18.735,70",
-        "falta": "-12.264,30",
-        "progresso": "60,438%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "avaliacoes_google": {
-        "meta": "17",
+        "meta": "0",
         "ate_o_momento": "0",
-        "falta": "17",
+        "falta": "0",
         "progresso": "0,00%",
         "valor_inicial": "345",
         "valor_atual": "345"
       },
       "meta_avaliacao": {
-        "meta": "125",
-        "ate_o_momento": "62",
-        "falta": "-63",
-        "progresso": "49,600%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_profilaxia": {
-        "meta": "23",
-        "ate_o_momento": "14",
-        "falta": "-9",
-        "progresso": "60,870%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_restauracao": {
-        "meta": "37",
-        "ate_o_momento": "16",
-        "falta": "-21",
-        "progresso": "43,243%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_convencional": {
-        "meta": "0",
-        "ate_o_momento": "9",
-        "falta": "9",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_estetico": {
-        "meta": "0",
-        "ate_o_momento": "0",
-        "falta": "0",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       }
     },
     "_status": "ok"
   },
   "Soledade": {
-    "mes_referencia": "2026-11",
+    "mes_referencia": "2026-12",
     "indicadores": {
       "ortodontia": {
-        "meta": "54.000,00",
-        "ate_o_momento": "41.707,00",
-        "falta": "-12.293,00",
-        "progresso": "77,235%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "clinico_geral": {
-        "meta": "38.000,00",
-        "ate_o_momento": "17.738,55",
-        "falta": "-20.261,45",
-        "progresso": "46,680%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "avaliacoes_google": {
-        "meta": "29",
+        "meta": "0",
         "ate_o_momento": "0",
-        "falta": "29",
+        "falta": "0",
         "progresso": "0,00%",
         "valor_inicial": "663",
         "valor_atual": "663"
       },
       "meta_avaliacao": {
-        "meta": "210",
-        "ate_o_momento": "141",
-        "falta": "-69",
-        "progresso": "67,143%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_profilaxia": {
-        "meta": "61",
-        "ate_o_momento": "55",
-        "falta": "-6",
-        "progresso": "90,164%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_restauracao": {
-        "meta": "27",
-        "ate_o_momento": "21",
-        "falta": "-6",
-        "progresso": "77,778%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_convencional": {
-        "meta": "0",
-        "ate_o_momento": "16",
-        "falta": "16",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_estetico": {
-        "meta": "0",
-        "ate_o_momento": "1",
-        "falta": "1",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       }
     },
     "_status": "ok"
   },
   "Veranópolis": {
-    "mes_referencia": "2026-11",
+    "mes_referencia": "2026-12",
     "indicadores": {
       "ortodontia": {
-        "meta": "28.500,00",
-        "ate_o_momento": "26.452,64",
-        "falta": "-2.047,36",
-        "progresso": "92,816%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "clinico_geral": {
-        "meta": "23.600,00",
-        "ate_o_momento": "9.429,58",
-        "falta": "-14.170,42",
-        "progresso": "39,956%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "avaliacoes_google": {
-        "meta": "12",
+        "meta": "0",
         "ate_o_momento": "0",
-        "falta": "12",
+        "falta": "0",
         "progresso": "0,00%",
         "valor_inicial": "229",
         "valor_atual": "229"
       },
       "meta_avaliacao": {
-        "meta": "79",
-        "ate_o_momento": "66",
-        "falta": "-13",
-        "progresso": "83,544%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_profilaxia": {
-        "meta": "31",
-        "ate_o_momento": "12",
-        "falta": "-19",
-        "progresso": "38,710%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "meta_restauracao": {
-        "meta": "20",
-        "ate_o_momento": "7",
-        "falta": "-13",
-        "progresso": "35,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_convencional": {
-        "meta": "0",
-        "ate_o_momento": "8",
-        "falta": "8",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       },
       "colagem_estetico": {
-        "meta": "0",
-        "ate_o_momento": "1",
-        "falta": "1",
-        "progresso": "0,000%"
+        "meta": "-",
+        "ate_o_momento": "-",
+        "falta": "-",
+        "progresso": "-"
       }
     },
     "_status": "ok"
